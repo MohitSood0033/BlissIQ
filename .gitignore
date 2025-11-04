@@ -1,0 +1,52 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Android
+android/.gradle/
+android/app/build/
+android/.idea/
+android/.settings/
+android/local.properties
+android/*.iml
+*.apk
+*.bin
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/*.pbxuser
+ios/*.xcodeproj/*.mode*
+ios/*.xcodeproj/*.perspective*
+
+# React Native
+*.pack
+*.hmap
+*.lock
+*.swp
+.expo/
+.expo-shared/
+*.keystore
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+*.log.*
+
+# Metro
+.cache/
+
